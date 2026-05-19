@@ -1,0 +1,4 @@
+Model,vs. Benchmark,DM Statistic (HLN),p-value,Beats Benchmark,Significant (5%),N
+ElasticNet,AR Baseline,2.43,0.0161,True,True,171
+Ensemble,AR Baseline,2.475,0.0143,True,True,171
+LASSO,AR Baseline,2.507,0.0131,True,True,171

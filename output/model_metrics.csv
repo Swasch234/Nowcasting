@@ -1,0 +1,5 @@
+Model,RMSE (pp),MAE (pp),MAPE (%),Directional Acc. (%),Correlation,N forecasts
+ElasticNet,1.417,0.593,26.53,97.7,0.942,171
+Ensemble,1.481,0.598,28.14,97.7,0.934,171
+LASSO,1.575,0.615,30.18,98.2,0.924,171
+AR Baseline,2.722,0.971,26.73,97.1,0.79,171
